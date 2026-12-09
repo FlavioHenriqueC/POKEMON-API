@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <h1>Minha Pokédex</h1>
+        <p>Pesquise seu Pokémon favorito!</p>
+
+        <div class="pesquisa">
+            <input
+                type="text"
+                id="pokemonId"
+                placeholder="Digite o ID ou nome"
+            >
+
+            <button onclick="buscarPokemon()">
+                Pesquisar
+            </button>
+        </div>
+
+        <p id="mensagem"></p>
+
+        <section id="resultado" class="card" hidden>
+
+            <img id="imagem" src="" alt="Imagem do Pokémon">
+
+            <h2 id="nome"></h2>
+
+            <p id="id"></p>
+            <p id="altura"></p>
+            <p id="peso"></p>
+            <p id="tipos"></p>
+            <p id="experiencia"></p>
+            <p id="habilidades"></p>
+
+        </section>
+
+    </main>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
